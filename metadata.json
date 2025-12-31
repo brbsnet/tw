@@ -1,0 +1,8 @@
+{
+  "name": "The Way - Curso de Inglês Cíclico",
+  "description": "Uma plataforma moderna e interativa para o curso de inglês The Way, focada em flexibilidade, metodologia cíclica e resultados reais.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
